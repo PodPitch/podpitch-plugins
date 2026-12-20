@@ -1,5 +1,7 @@
 # PodPitch plugins
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-podpitch-podpitch-plugins-15d0ab9d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-podpitch-podpitch-plugins-15d0ab9d)
+
 Find podcasts that fit your expertise, audience, or story through ChatGPT, Claude, and MCP agents. Public discovery works without a PodPitch account and never returns contact email addresses.
 
 Existing customers can connect their PodPitch account in the browser to manage campaigns, drafts, inbox replies, templates, and outreach. Existing team permissions, subscription rules, and pitch limits apply. The agent feedback tool records reproducible bugs for PodPitch's engineering team.
